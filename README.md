@@ -1,32 +1,61 @@
-# React + TypeScript + Vite
+# SapphireIQ – Markdown Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A Markdown Notes Application built using React, TypeScript, Zustand and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
+- Create, edit and delete notes
+- Markdown editor with live preview
+- Text formatting and headings
+- Search notes
+- Organize notes using tags
+- Pin important notes
+- Dark mode
+- Import and export notes
+- Automatic saving using local storage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React
+- TypeScript
+- Vite
+- Zustand
+- Tailwind CSS
+- React Markdown
 
-## React Compiler
+## Installation and Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Prerequisites:** Install [Node.js](https://nodejs.org/) on your computer.
 
-## Expanding the Oxlint configuration
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install the required dependencies:
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+5. Start the development server:
+
+```bash
+npm run dev
+```
+
+6. Open the local URL displayed in the terminal (usually `http://localhost:5173/`) in your browser.
+
+## Build for Production
+
+To create a production build, run:
+
+```bash
+npm run build
+```
+
+## Note
+
+This project currently runs locally using the Vite development server. It is not hosted online, so users need to download the source code, install the dependencies and run it on their own computers.
+
+Notes are saved in the browser's local storage.
+
+## Author
+
+Developed as a React and TypeScript project.
